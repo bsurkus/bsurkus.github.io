@@ -84,6 +84,7 @@ html .sk.ok img{opacity:1}
 .ctas{display:flex;gap:12px;flex-wrap:wrap}
 .me{position:relative;max-width:380px;justify-self:end;width:100%}
 .me img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:28px;background:var(--soft);box-shadow:0 24px 60px var(--shd)}
+.hero .wrap.logos[hidden]{display:none}
 .hero .wrap.logos{margin-top:calc(2*clamp(28px,3.5vw,56px));display:flex;align-items:center;justify-content:space-between;gap:24px 36px;flex-wrap:nowrap}
 .logos img{width:auto;max-width:22%;opacity:.85}
 @media(max-width:600px){.hero .wrap.logos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px}.logos img{max-width:100%}}
@@ -99,7 +100,7 @@ html .sk.ok img{opacity:1}
     <img src="img/benjamin.webp" alt="Portrait of Benjamin Surkus" width="800" height="972">
   </div>
 </div>
-<div class="wrap logos" aria-label="Companies I have worked with">
+<div class="wrap logos" aria-label="Companies I have worked with" hidden>
   <img src="img/logos/mirakl.svg" alt="Mirakl" style="height:clamp(22px,2.4vw,28px)">
   <img src="img/logos/cdiscount.svg" alt="Cdiscount" style="height:clamp(26px,3vw,36px)">
   <img src="img/logos/planet-cards.svg" alt="Planet Cards" style="height:clamp(24px,2.6vw,31px)">
@@ -140,26 +141,26 @@ html .sk.ok img{opacity:1}
 .ex h2{font-size:clamp(32px,4.4vw,48px)}
 .ex .head p{color:var(--mute);max-width:40ch}
 .skills{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.skills li{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.25fr) minmax(0,1.3fr);gap:16px clamp(20px,3vw,48px);align-items:center;padding:clamp(20px,2.6vw,30px) clamp(0px,1.4vw,18px);border-bottom:1px solid var(--line);transition:background-color .3s ease}
+.skills li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:16px clamp(20px,3vw,48px);align-items:center;padding:clamp(20px,2.6vw,30px) clamp(0px,1.4vw,18px);border-bottom:1px solid var(--line);transition:background-color .3s ease}
 .skills li:hover{background:var(--soft)}
 .skills h3{font-size:clamp(20px,2.1vw,26px);display:flex;align-items:center;gap:12px}
 .skills h3::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--or);flex:none;transition:transform .3s ease}
 .skills li:hover h3::before{transform:scale(1.4)}
-.skills p{color:var(--mute)}
+.skills p{color:var(--mute);max-width:68ch}
 .chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
-.chips a{font-size:13px;font-weight:500;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg);white-space:nowrap;text-decoration:none;transition:border-color .2s,color .2s}
+.chips span,.chips a{font-size:13px;font-weight:500;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg);white-space:nowrap;text-decoration:none;transition:border-color .2s,color .2s}
 .chips a span{color:var(--or)}
 .chips a:hover{border-color:var(--or);color:var(--or)}
-@media(max-width:900px){.skills li{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}.chips{grid-column:2;justify-content:flex-start}}
+@media(max-width:900px){.skills li{grid-template-columns:minmax(0,1fr) minmax(0,1.8fr)}}
 @media(max-width:600px){.skills li{grid-template-columns:1fr;gap:10px;padding-inline:0}.chips{grid-column:auto}}
 </style>
 <section class="band ex" id="expertise"><div class="wrap">
   <div class="head"><h2>What I bring to a team</h2><p>Leading people, building systems, and staying close to the product.</p></div>
   <ul class="skills">
-    <li><h3>Team leadership</h3><p>From solo designer to managing four, I&#39;ve built teams that ship fast without becoming the bottleneck, with critiques, pair design and clear rituals.</p><div class="chips"><a href="#mirakl-ads">Mirakl Ads <span aria-hidden="true">→</span></a><a href="#mirakl-connect">Mirakl Connect <span aria-hidden="true">→</span></a><a href="#cdiscount-mobile">Cdiscount mobile <span aria-hidden="true">→</span></a></div></li>
-    <li><h3>Design systems</h3><p>I helped build Roma from its first components to 95% of the platform migrated in 8 months, and made PMs autonomous on small features.</p><div class="chips"><a href="#design-system">Roma <span aria-hidden="true">→</span></a><a href="#mirakl-ads">Mirakl Ads <span aria-hidden="true">→</span></a><a href="#mirakl-connect">Mirakl Connect <span aria-hidden="true">→</span></a></div></li>
-    <li><h3>Product and growth</h3><p>A/B-tested iterations that moved the numbers: +50% mobile conversion, +15% checkout completion, +30% advertiser budget.</p><div class="chips"><a href="#cdiscount-mobile">Cdiscount mobile <span aria-hidden="true">→</span></a><a href="#cdiscount-checkout">Cdiscount checkout <span aria-hidden="true">→</span></a><a href="#cdiscount-desktop">Cdiscount desktop <span aria-hidden="true">→</span></a></div></li>
-    <li><h3>AI-assisted design</h3><p>Designing how people work with AI: automate when confidence is high, recommend when it&#39;s low, plus agents that check our own designs against the guidelines.</p><div class="chips"><a href="#mirakl-connect">Mirakl Connect <span aria-hidden="true">→</span></a><a href="#mirakl-ads">Mirakl Ads <span aria-hidden="true">→</span></a><a href="#design-system">Roma <span aria-hidden="true">→</span></a></div></li>
+    <li><h3>Team leadership</h3><p>I stay close to the work: pair design, honest critiques and clear rituals, so the team ships fast and grows. I hire for curiosity, give each designer real ownership of a product area, and step in hands-on when a project needs it.</p></li>
+    <li><h3>Design systems</h3><p>I build systems people actually adopt, by putting product teams first and keeping design from becoming the bottleneck. That means shipping components alongside real features, letting old and new coexist during migrations, and making PMs autonomous on the simple stuff.</p></li>
+    <li><h3>Product and growth</h3><p>I measure before I argue: data, A/B tests and customer feedback decide, not opinions. Big bets get a clear hypothesis, small ones ship in tested slices, and every release is a chance to learn something.</p></li>
+    <li><h3>AI-assisted design</h3><p>I design how people trust AI: automate when it&#39;s confident, let users decide when it isn&#39;t. On my own team, AI checks our designs against the guidelines and turns prototypes into real code, so we spend more time on the problems that matter.</p></li>
   </ul>
 </div></section>
 
