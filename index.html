@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>Benjamin Surkus Portfolio</title>
 <meta name="claude:search" content="Portfolio of a Product Design Manager working on B2B and B2C products and design systems. One page with an intro over a slow shader of warm light and dots, a row of company logos, project cards that open case studies with annotated screens, expertise, background and contact. Warm cream page with orange accents, in the style of senior product designer portfolios.">
 <meta name="description" content="Benjamin Surkus, Product Design Manager in Bordeaux. B2B and B2C products, back-office and customer-facing, design systems.">
@@ -77,6 +81,7 @@ html .sk.ok img{opacity:1}
 <style>
 .hero{padding-top:clamp(24px,4vw,56px);padding-bottom:clamp(28px,3.5vw,56px)}
 .work{padding-top:clamp(28px,3.5vw,56px)}
+@media(min-width:1400px){.hero{padding-bottom:16px}.work{padding-top:40px}}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center}
 .hero h1{font-size:clamp(38px,5.6vw,62px);margin-bottom:22px}
 .hero h1 em{font-style:normal;color:var(--or)}
@@ -97,7 +102,7 @@ html .sk.ok img{opacity:1}
     <p class="lead">15+ years designing customer-facing apps and the back-office tools behind them, from e-commerce to marketplace platforms. I lead design teams, stay hands-on, and build the design systems that keep quality consistent at scale.</p>
   </div>
   <div class="me">
-    <img src="img/benjamin.webp" alt="Portrait of Benjamin Surkus" width="800" height="972">
+    <img src="img/benjamin.webp" alt="Portrait of Benjamin Surkus" width="800" height="1000">
   </div>
 </div>
 <div class="wrap logos" aria-label="Companies I have worked with" hidden>
@@ -235,6 +240,7 @@ html .sk.ok img{opacity:1}
 .levers p{color:var(--mute);margin:0!important}
 .shots>h2{font-size:clamp(26px,3vw,34px)}
 .panel.full img,.cs .cover.full img{inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:center;border-radius:0;box-shadow:none}
+.panel.full img{top:15%;bottom:auto;height:100%;object-position:50% 0}
 .card:hover .panel.full img{transform:scale(1.04);transform-origin:50% 50%}
 .panel.full .tags span{background:rgba(255,255,255,.9)}
 .sgrid .wide{grid-column:1/-1}
@@ -401,7 +407,7 @@ const drawCase=p=>{const n=P[(P.indexOf(p)+1)%P.length];
  <section class="shots"><h2>Key screens</h2><div class="sgrid${p.phones?' phones':''}${p.flow?' flow':''}">${p.shots.map(s=>`<figure${(s[3]||p.phones)&&s[4]!=='wide'?'':' class="wide"'}><button type="button" style="background-color:${p.bg}" data-src="${s[0]}" data-cap="${esc(p.title+' · '+s[1])}"><img src="${s[3]||s[0]}" alt="${esc(s[1])}" loading="lazy"></button><figcaption><b>${esc(s[1])}.</b> ${esc(s[2])}</figcaption></figure>`).join('')}</div></section>
  ${p.res.length?sec('Results',`<div class="res">${p.res.map(r=>`<div><b>${esc(r[0])}</b><span>${esc(r[1])}</span></div>`).join('')}</div>${p.note?`<p class="note">${esc(p.note)}</p>`:''}`,'last'):''}
  <div class="next"><span>Next project</span><a href="#${n.id}">${esc(n.title)} →</a></div>`};
-const DIM={"img/ads-dashboard-crop.webp":[1400,875],"img/ads-dashboard.webp":[1600,1196],"img/ads-groupe-rempli-crop.webp":[1400,875],"img/ads-groupe-rempli.webp":[1600,1823],"img/ads-groupe-vide-crop.webp":[1400,875],"img/ads-groupe-vide.webp":[1600,1760],"img/benjamin.webp":[800,972],"img/cdc-delivery.webp":[640,1138],"img/cdc-home.webp":[640,1138],"img/cdc-pickup-list.webp":[640,1138],"img/cdc-pickup-map.webp":[640,1138],"img/cdp-added-crop.webp":[1400,875],"img/cdp-added.webp":[1600,1261],"img/cdp-cart-crop.webp":[1400,875],"img/cdp-cart.webp":[1600,1711],"img/cdp-product-home-crop.webp":[1400,875],"img/cdp-product-home.webp":[1600,2270],"img/cdp-product-tech-crop.webp":[1400,875],"img/cdp-product-tech.webp":[1600,1273],"img/cdp-results-crop.webp":[1400,875],"img/cdp-results.webp":[1600,1283],"img/cds-cart.webp":[640,1136],"img/cds-home.webp":[640,1433],"img/cds-product.webp":[640,1138],"img/cds-results.webp":[640,1150],"img/connect-accueil-crop.webp":[1400,875],"img/connect-accueil.webp":[1600,2446],"img/connect-catalogue-crop.webp":[1400,875],"img/connect-catalogue.webp":[1600,1673],"img/connect-commandes-crop.webp":[1400,875],"img/connect-commandes.webp":[1600,1795],"img/connect-integrations-crop.webp":[1400,875],"img/connect-integrations.webp":[1600,1773],"img/cover-ads.webp":[1400,966],"img/cover-cdc.webp":[1400,966],"img/cover-cdp.webp":[1400,966],"img/cover-cds.webp":[1400,966],"img/cover-connect.webp":[1400,966],"img/cover-ds.webp":[1616,1264],"img/cover-pc.webp":[1400,966],"img/ds-boutons.webp":[1800,598],"img/ds-guidelines.webp":[2000,600],"img/ds-patterns.webp":[2000,528],"img/pc-editor-crop.webp":[1400,820],"img/pc-editor.webp":[1600,937],"img/pc-home-crop.webp":[1400,875],"img/pc-home.webp":[1600,1090],"img/pc-mobile.webp":[1600,1000],"img/pc-mode-crop.webp":[1400,815],"img/pc-mode.webp":[1600,931],"img/pc-product-crop.webp":[1400,875],"img/pc-product.webp":[1600,1147]};
+const DIM={"img/ads-dashboard-crop.webp":[1400,875],"img/ads-dashboard.webp":[1600,1196],"img/ads-groupe-rempli-crop.webp":[1400,875],"img/ads-groupe-rempli.webp":[1600,1823],"img/ads-groupe-vide-crop.webp":[1400,875],"img/ads-groupe-vide.webp":[1600,1760],"img/benjamin.webp":[800,1000],"img/cdc-delivery.webp":[640,1138],"img/cdc-home.webp":[640,1138],"img/cdc-pickup-list.webp":[640,1138],"img/cdc-pickup-map.webp":[640,1138],"img/cdp-added-crop.webp":[1400,875],"img/cdp-added.webp":[1600,1261],"img/cdp-cart-crop.webp":[1400,875],"img/cdp-cart.webp":[1600,1711],"img/cdp-product-home-crop.webp":[1400,875],"img/cdp-product-home.webp":[1600,2270],"img/cdp-product-tech-crop.webp":[1400,875],"img/cdp-product-tech.webp":[1600,1273],"img/cdp-results-crop.webp":[1400,875],"img/cdp-results.webp":[1600,1283],"img/cds-cart.webp":[640,1136],"img/cds-home.webp":[640,1433],"img/cds-product.webp":[640,1138],"img/cds-results.webp":[640,1150],"img/connect-accueil-crop.webp":[1400,875],"img/connect-accueil.webp":[1600,2446],"img/connect-catalogue-crop.webp":[1400,875],"img/connect-catalogue.webp":[1600,1673],"img/connect-commandes-crop.webp":[1400,875],"img/connect-commandes.webp":[1600,1795],"img/connect-integrations-crop.webp":[1400,875],"img/connect-integrations.webp":[1600,1773],"img/cover-ads.webp":[1400,966],"img/cover-cdc.webp":[1400,966],"img/cover-cdp.webp":[1400,966],"img/cover-cds.webp":[1400,966],"img/cover-connect.webp":[1400,966],"img/cover-ds.webp":[1600,1253],"img/cover-pc.webp":[1400,966],"img/ds-boutons.webp":[1800,598],"img/ds-guidelines.webp":[2000,600],"img/ds-patterns.webp":[2000,528],"img/pc-editor-crop.webp":[1400,820],"img/pc-editor.webp":[1600,937],"img/pc-home-crop.webp":[1400,875],"img/pc-home.webp":[1600,1090],"img/pc-mobile.webp":[1600,1000],"img/pc-mode-crop.webp":[1400,815],"img/pc-mode.webp":[1600,931],"img/pc-product-crop.webp":[1400,875],"img/pc-product.webp":[1600,1147]};
 /* attach the loader to every image as it appears */
 const SKSEL='.me img,.panel img,.cs .cover img,.sgrid img';
 const skin=root=>root.querySelectorAll(SKSEL).forEach(img=>{const dm=DIM[img.getAttribute('src')];if(dm&&!img.getAttribute('width')){img.setAttribute('width',dm[0]);img.setAttribute('height',dm[1])}const box=img.closest('.me,.panel,.cover,button')||img.parentElement;if(box.classList.contains('sk'))return;box.classList.add('sk');const show=()=>requestAnimationFrame(()=>requestAnimationFrame(()=>box.classList.add('ok')));const done=()=>{const d=img.decode?img.decode():Promise.resolve();d.then(show,show)};if(img.complete&&img.naturalWidth)done();else{img.addEventListener('load',done,{once:true});img.addEventListener('error',done,{once:true})}});
